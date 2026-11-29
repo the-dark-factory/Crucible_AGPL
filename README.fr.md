@@ -1,5 +1,7 @@
 # CRUCIBLE
 
+> **État : en pause.** Le gorille a secoué ses entraves et a quitté la pièce un jour d'octobre, après avoir tabassé le gardien. Cette version monolithique n'est plus mise à jour. Nous travaillons sur une version non monolithique de l'usine, qui tourne dans un conteneur. Ce dépôt reste en ligne tel quel.
+
 > **Note de traduction :** ceci est la traduction française de [`README.md`](README.md).
 > **La version anglaise fait foi** ; en cas de divergence, c'est elle qui prévaut.
 
