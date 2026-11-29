@@ -1,5 +1,7 @@
 # CRUCIBLE
 
+> **Status: paused.** The gorilla shook off his restraints and left the room some time in October, after beating up the keeper. This monolithic release is no longer being updated. We are working on a non-monolithic version of the factory that runs in a container. This repository stays up as it is.
+
 🌐 [简体中文](README.zh-Hans.md) · [Français](README.fr.md) — quick guides: [中文](GUIDE.zh-Hans.md) · [FR](GUIDE.fr.md). Translations; the English text governs.
 
 A factory that turns a written specification into Ada/SPARK with a machine-checked proof, refuses to deliver
