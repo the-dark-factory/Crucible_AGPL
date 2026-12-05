@@ -1,6 +1,7 @@
 # CRUCIBLE
 
-> **État : en pause.** Le gorille a secoué ses entraves et a quitté la pièce un jour d'octobre, après avoir tabassé le gardien. Cette version monolithique n'est plus mise à jour. Nous travaillons sur une version non monolithique de l'usine, qui tourne dans un conteneur. Ce dépôt reste en ligne tel quel.
+> **Retiré.** Crucible était une première tentative d'usine logicielle, écrite en Ada/SPARK. Elle n'a pas fonctionné comme nous l'espérions, et elle n'est plus développée ni maintenue. Nous la laissons ici comme un artefact intéressant.
+> Ne la laissez pas vous détourner de créer quelque chose qui a du sens.
 
 > **Note de traduction :** ceci est la traduction française de [`README.md`](README.md).
 > **La version anglaise fait foi** ; en cas de divergence, c'est elle qui prévaut.

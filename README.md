@@ -1,6 +1,7 @@
 # CRUCIBLE
 
-> **Status: paused.** The gorilla shook off his restraints and left the room some time in October, after beating up the keeper. This monolithic release is no longer being updated. We are working on a non-monolithic version of the factory that runs in a container. This repository stays up as it is.
+> **Retired.** Crucible was an early attempt at a software factory, written in Ada/SPARK. It did not work as we hoped, and it is no longer developed or supported. We have left it here as an interesting artifact.
+> Don't let it distract you from creating something meaningful.
 
 🌐 [简体中文](README.zh-Hans.md) · [Français](README.fr.md) — quick guides: [中文](GUIDE.zh-Hans.md) · [FR](GUIDE.fr.md). Translations; the English text governs.
 
